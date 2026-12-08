@@ -1,0 +1,2 @@
+This is the Odin Recipes project, it's all about practicing the thing learned in the html foundation section of TOP, here i will create a basic recipe site using only html, goal is to practice and use what i learned.
+ The things i will do are use links, images, lists, paragraphs and etc.

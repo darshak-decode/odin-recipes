@@ -1,0 +1,38 @@
+
+
+ body {
+    box-sizing: border-box;
+    margin: 0px;
+    background-color: rgb(170, 141, 106);
+    
+}
+
+h1{
+    text-align: center;
+    color: rgb(114, 95, 71);
+    background-color: beige;
+    padding: 2px;
+    margin: 0px;
+    font-size: 50px;
+}
+
+p,
+ul {
+    background-color: rgb(170, 141, 106);
+    font-size: larger;
+}
+
+ul {
+    border: 8px solid  rgb(170, 141, 106);
+    margin: 0px;
+}
+
+p {
+    border: 8px solid  rgb(170, 141, 106);
+    margin: 0px;
+}
+
+a {
+    color: rgb(19, 63, 104);
+}
+
